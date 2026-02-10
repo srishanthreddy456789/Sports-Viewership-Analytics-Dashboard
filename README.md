@@ -96,9 +96,9 @@ This dashboard helps sports broadcasters and analysts:
 
 ## 📬 Contact
 
-Created by **YASH TRIPATHI**  
-📧 yashtripathi7777@gmail.com  
-🔗 www.linkedin.com/in/yash-tripathi-7a42a52aa 
+Created by **Narra Srishanth Reddy**  
+📧 srishanthreddy311030@gmail.com  
+🔗 https://www.linkedin.com/in/srishanth-reddy-narra-61a1142a0/
 
 ---
 
