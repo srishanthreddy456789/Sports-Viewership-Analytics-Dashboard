@@ -8,7 +8,7 @@ The dashboard helps stakeholders understand **viewer engagement**, **revenue tre
 
 ## 🚀 Project Overview
 
-The **Dashboard** consolidates sports broadcast data to uncover insights such as:
+The **Dashboard** consolidates sports broadcast data to uncover insights such as :
 - Total engagement across sports and broadcasters  
 - Revenue contribution by region and broadcaster  
 - Watch-time patterns by age group  
